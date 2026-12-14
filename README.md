@@ -31,7 +31,7 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,java,mongodb,mysql,git,github,docker,figma,vscode&perline=9" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,vue,cpp,mysql,nodejs,react,arduino,git,github,vscode&perline=7" />
 </p>
 
 ---
@@ -45,18 +45,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Prabashlakshitha&theme=tokyonight&hide_border=true&background=0f0c29&ring=9B5DE5&fire=F15BB5&currStreakLabel=00F5D4" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prabashlakshitha&bg_color=0f0c29&color=e0e0ff&line=9b5de5&point=00f5d4&area=true&hide_border=true" />
-</p>
-
----
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Prabashlakshitha&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" />
 </p>
 
 ---
