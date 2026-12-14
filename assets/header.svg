@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0c29">
+        <animate attributeName="stop-color" values="#0f0c29;#1a1446;#0f0c29" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#302b63"/>
+      <stop offset="100%" stop-color="#24243e">
+        <animate attributeName="stop-color" values="#24243e;#3a1c71;#24243e" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="50%" stop-color="#9b5de5"/>
+      <stop offset="100%" stop-color="#f15bb5"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="25"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+
+  <!-- floating glow orbs -->
+  <circle cx="180" cy="80" r="70" fill="#9b5de5" opacity="0.45" filter="url(#glow)">
+    <animate attributeName="cy" values="80;120;80" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="220" r="90" fill="#00f5d4" opacity="0.3" filter="url(#glow)">
+    <animate attributeName="cx" values="1020;960;1020" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="820" cy="60" r="50" fill="#f15bb5" opacity="0.35" filter="url(#glow)">
+    <animate attributeName="cy" values="60;100;60" dur="5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- grid lines -->
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <path d="M0 75H1200M0 150H1200M0 225H1200"/>
+    <path d="M150 0V300M300 0V300M450 0V300M600 0V300M750 0V300M900 0V300M1050 0V300"/>
+  </g>
+
+  <!-- code brackets -->
+  <text x="70" y="185" font-family="Consolas, monospace" font-size="90" fill="#ffffff" opacity="0.12">&lt;/&gt;</text>
+  <text x="1030" y="120" font-family="Consolas, monospace" font-size="60" fill="#ffffff" opacity="0.12">{ }</text>
+
+  <text x="600" y="140" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="url(#text)">
+    Hi, I'm Prabash Lakshitha
+  </text>
+  <text x="600" y="195" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#e0e0ff" opacity="0.85">
+    Developer  •  Open Source Enthusiast  •  Lifelong Learner
+  </text>
+
+  <!-- blinking cursor bar -->
+  <rect x="540" y="225" width="120" height="4" rx="2" fill="url(#text)">
+    <animate attributeName="width" values="120;200;120" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="540;500;540" dur="3s" repeatCount="indefinite"/>
+  </rect>
+</svg>
